@@ -1,72 +1,72 @@
 {
-  "weekStart": "2026-11-16",
-  "weekEnd": "2026-11-22",
-  "title": "16 - 22 Kasım Haftası Akşam Yemeği Planı",
-  "updatedAt": "2026-11-15T19:30:13.832Z",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "title": "23 - 29 Kasım Haftası Akşam Yemeği Planı",
+  "updatedAt": "2026-11-22T20:31:01.524Z",
   "timezone": "Europe/Istanbul",
   "days": [
     {
       "day": "Pazartesi",
-      "date": "2026-11-16",
+      "date": "2026-11-23",
       "type": "sebze",
       "typeLabel": "Sebze Günü",
-      "soup": "Düğün çorbası",
-      "main": "Pırasa yemeği",
-      "side": "Cacık"
+      "soup": "Ezogelin çorbası",
+      "main": "Ispanak yemeği",
+      "side": "Havuç tarator"
     },
     {
       "day": "Salı",
-      "date": "2026-11-17",
+      "date": "2026-11-24",
       "type": "et_tavuk",
       "typeLabel": "Et/Tavuk Günü",
-      "soup": "Tel şehriye çorbası",
-      "main": "Tavuk haşlama",
-      "side": "Makarna"
+      "soup": "Sebze çorbası",
+      "main": "Sebzeli tavuk",
+      "side": "Patates püresi"
     },
     {
       "day": "Çarşamba",
-      "date": "2026-11-18",
-      "type": "sebze",
-      "typeLabel": "Sebze Günü",
-      "soup": "Sebze çorbası",
-      "main": "Zeytinyağlı barbunya pilaki",
-      "side": "Roka salatası"
-    },
-    {
-      "day": "Perşembe",
-      "date": "2026-11-19",
-      "type": "et_tavuk",
-      "typeLabel": "Et/Tavuk Günü",
-      "soup": "Yoğurt çorbası",
-      "main": "Etli kuru fasulye",
-      "side": "Patates püresi"
-    },
-    {
-      "day": "Cuma",
-      "date": "2026-11-20",
-      "type": "sebze",
-      "typeLabel": "Sebze Günü",
-      "soup": "Mercimek çorbası",
-      "main": "Sebzeli türlü",
-      "side": "Kase yoğurt"
-    },
-    {
-      "day": "Cumartesi",
-      "date": "2026-11-21",
-      "type": "balik",
-      "typeLabel": "Balık Günü",
-      "soup": "Tarhana çorbası",
-      "main": "Izgara balık",
-      "side": "Cacık"
-    },
-    {
-      "day": "Pazar",
-      "date": "2026-11-22",
+      "date": "2026-11-25",
       "type": "sebze",
       "typeLabel": "Sebze Günü",
       "soup": "Yayla çorbası",
-      "main": "Patlıcan yemeği",
+      "main": "Kabak yemeği",
+      "side": "Bulgur pilavı"
+    },
+    {
+      "day": "Perşembe",
+      "date": "2026-11-26",
+      "type": "et_tavuk",
+      "typeLabel": "Et/Tavuk Günü",
+      "soup": "Yoğurt çorbası",
+      "main": "Fırında köfte",
+      "side": "Roka salatası"
+    },
+    {
+      "day": "Cuma",
+      "date": "2026-11-27",
+      "type": "sebze",
+      "typeLabel": "Sebze Günü",
+      "soup": "Düğün çorbası",
+      "main": "Nohutlu sebze yemeği",
+      "side": "Pirinç pilavı"
+    },
+    {
+      "day": "Cumartesi",
+      "date": "2026-11-28",
+      "type": "balik",
+      "typeLabel": "Balık Günü",
+      "soup": "Tel şehriye çorbası",
+      "main": "Fırında somon",
       "side": "Patates püresi"
+    },
+    {
+      "day": "Pazar",
+      "date": "2026-11-29",
+      "type": "sebze",
+      "typeLabel": "Sebze Günü",
+      "soup": "Mercimek çorbası",
+      "main": "Zeytinyağlı taze fasulye",
+      "side": "Roka salatası"
     }
   ]
 }
